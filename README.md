@@ -154,7 +154,7 @@ Registration successful! You can now log in using your roll number.
 
 **👤 Sumit Arora**  
 📧 Email: *sumitmakkar05@gmail.com*  
-💼 GitHub: [github.com/yourusername](https://github.com/Sumit2629)  
+💼 GitHub: (https://github.com/Sumit2629)  
 
 ---
 
